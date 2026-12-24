@@ -1,0 +1,15 @@
+{
+  "$schema": "https://jazz.tools/schemas/jazz.permissions.v1.json",
+  "$generated": {
+    "by": "jazz-tools generate from schema.ts — edit the TypeScript, not this file",
+    "sha256": "f8565d901b6c4f84c250ba970e81c201f68cb01f42ed7c772a0e885d5028ad8a"
+  },
+  "tables": {
+    "tasks": {
+      "read": "$createdBy.account = session.user",
+      "insert": "true",
+      "update": "$createdBy.account = session.user",
+      "delete": "false"
+    }
+  }
+}

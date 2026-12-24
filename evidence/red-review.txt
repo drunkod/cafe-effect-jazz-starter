@@ -1,0 +1,70 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> cafe-effect-jazz-starter@0.1.0 test:fast
+> vitest run tests/todo.story.test.ts tests/todo.scene.test.ts
+
+
+ RUN  v5.0.2 <checkout>
+
+ ❯ tests/todo.story.test.ts (6 tests | 2 failed) 31ms
+   × late write success cannot hide the stopped read stream or clear an unconfirmed draft 7ms
+   × late write failure cannot replace the stopped read stream recovery state 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/todo.story.test.ts > late write success cannot hide the stopped read stream or clear an unconfirmed draft
+AssertionError: expected '' to be 'Keep draft' // Object.is equality
+
+- Expected
++ Received
+
+- Keep draft
+
+ ❯ tests/todo.story.test.ts:62:27
+     60|     expect(s.model.pending).toBe(false);
+     61|     expect(s.model.tasks).toEqual([]);
+     62|     expect(s.model.title).toBe("Keep draft");
+       |                           ^
+     63|     expect(s.model.error).toBe("Tasks unavailable. Reload to reconnect…
+     64|   }))));
+ ❯ IteratorImpl.~effect/Effect/successCont node_modules/effect/src/internal/effect.ts:1587:28
+ ❯ FiberImpl.succeedWith node_modules/effect/src/internal/effect.ts:802:30
+ ❯ ContImpl.succeedPayload [as ~effect/Effect/successCont] node_modules/effect/src/internal/effect.ts:1671:16
+ ❯ ExitPrimitive.~effect/Effect/evaluate node_modules/effect/src/internal/core.ts:609:30
+ ❯ FiberImpl.runLoop node_modules/effect/src/internal/effect.ts:741:43
+ ❯ FiberImpl.evaluate node_modules/effect/src/internal/effect.ts:665:23
+ ❯ runFiber node_modules/effect/src/internal/effect.ts:5842:9
+ ❯ node_modules/effect/src/internal/effect.ts:5865:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/todo.story.test.ts > late write failure cannot replace the stopped read stream recovery state
+AssertionError: expected 'Write rejected' to be 'Tasks unavailable. Reload to reconnec…' // Object.is equality
+
+Expected: "Tasks unavailable. Reload to reconnect."
+Received: "Write rejected"
+
+ ❯ tests/todo.story.test.ts:75:27
+     73|     expect(s.model.ready).toBe(false);
+     74|     expect(s.model.pending).toBe(false);
+     75|     expect(s.model.error).toBe("Tasks unavailable. Reload to reconnect…
+       |                           ^
+     76|   }))));
+     77|
+ ❯ IteratorImpl.~effect/Effect/successCont node_modules/effect/src/internal/effect.ts:1587:28
+ ❯ FiberImpl.succeedWith node_modules/effect/src/internal/effect.ts:802:30
+ ❯ ContImpl.succeedPayload [as ~effect/Effect/successCont] node_modules/effect/src/internal/effect.ts:1671:16
+ ❯ ExitPrimitive.~effect/Effect/evaluate node_modules/effect/src/internal/core.ts:609:30
+ ❯ FiberImpl.runLoop node_modules/effect/src/internal/effect.ts:741:43
+ ❯ FiberImpl.evaluate node_modules/effect/src/internal/effect.ts:665:23
+ ❯ runFiber node_modules/effect/src/internal/effect.ts:5842:9
+ ❯ node_modules/effect/src/internal/effect.ts:5865:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  2 failed | 5 passed (7)
+   Start at  18:35:31
+   Duration  3.59s (import 82%, transform 16%, tests 2%)
+

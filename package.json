@@ -1,0 +1,36 @@
+{
+  "name": "cafe-effect-jazz-starter",
+  "version": "0.1.0",
+  "description": "Minimal local-first Effect UI + Jazz starter with test-first acceptance",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "generate": "jazz-tools generate",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:fast": "vitest run tests/todo.story.test.ts tests/todo.scene.test.ts",
+    "test:integration": "vitest run tests/todo.jazz.test.ts tests/todo.policy.test.ts",
+    "test:browser": "playwright test",
+    "verify": "npm run check:schema && npm run typecheck && npm test && npm run build",
+    "check:schema": "jazz-tools generate --check"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "effect": "4.2.1",
+    "jazz-tools": "2.0.0-beta.10"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "24.10.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.1",
+    "vitest": "5.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "npm@11.21.3"
+}

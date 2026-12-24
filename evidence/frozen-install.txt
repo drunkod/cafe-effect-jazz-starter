@@ -1,0 +1,5 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn deprecated @opentelemetry/sdk-trace-base@2.7.1: Use @opentelemetry/sdk-trace package
+npm warn deprecated @opentelemetry/sdk-trace-base@2.7.1: Use @opentelemetry/sdk-trace package
+
+added 103 packages in 55s

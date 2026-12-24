@@ -1,0 +1,82 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> cafe-effect-jazz-starter@0.1.0 test:fast
+> vitest run tests/todo.story.test.ts tests/todo.scene.test.ts
+
+
+ RUN  v5.0.2 <checkout>
+
+ ❯ tests/todo.story.test.ts (2 tests | 2 failed) 109ms
+   × issues a trimmed Add command without pretending the row was read, then clears draft on success 95ms
+   × sets the intended value on the existing row and keeps confirmed projection on failure 2ms
+ ❯ tests/todo.scene.test.ts (1 test | 1 failed) 203ms
+   × a user enters a task, submits, and sees the unchanged draft on failure 189ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/todo.scene.test.ts > a user enters a task, submits, and sees the unchanged draft on failure
+Error: HtmlScene.expectExact: expected Tasks.add({"title":"Book train"}); pending: nothing
+ ❯ StepsImpl.expectExact node_modules/effect/src/ui/internal/steps.ts:418:13
+ ❯ tests/todo.scene.test.ts:13:18
+     11|     s.subscription("tasks", Message.ObservedTasks({ tasks: [] }));
+     12|     s.type(title, "Book train").expect(title).toHaveValue("Book train"…
+     13|     s.click(add).expectExact(AddTask.make({ title: "Book train" }));
+       |                  ^
+     14|     s.resolve(AddTask, Message.WriteFailed({ reason: "Write rejected" …
+     15|       .expect(HtmlLocator.role("alert")).toHaveText("Write rejected");
+ ❯ IteratorImpl.~effect/Effect/successCont node_modules/effect/src/internal/effect.ts:1587:28
+ ❯ FiberImpl.succeedWith node_modules/effect/src/internal/effect.ts:802:30
+ ❯ ContImpl.succeedPayload [as ~effect/Effect/successCont] node_modules/effect/src/internal/effect.ts:1671:16
+ ❯ ExitPrimitive.~effect/Effect/evaluate node_modules/effect/src/internal/core.ts:609:30
+ ❯ FiberImpl.runLoop node_modules/effect/src/internal/effect.ts:741:43
+ ❯ FiberImpl.evaluate node_modules/effect/src/internal/effect.ts:665:23
+ ❯ runFiber node_modules/effect/src/internal/effect.ts:5842:9
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/todo.story.test.ts > issues a trimmed Add command without pretending the row was read, then clears draft on success
+Error: Story.expectExact: expected Tasks.add({"title":"Draft"}); pending: nothing
+ ❯ StepsImpl.expectExact node_modules/effect/src/ui/internal/steps.ts:418:13
+ ❯ tests/todo.story.test.ts:11:33
+      9|     s.send(Message.ObservedTasks({ tasks: [] }));
+     10|     s.send(Message.ChangedTitle({ title: "  Draft  " }));
+     11|     s.send(Message.Submitted()).expectExact(AddTask.make({ title: "Dra…
+       |                                 ^
+     12|     expect(s.model.pending).toBe(true);
+     13|     expect(s.model.tasks).toEqual([]);
+ ❯ IteratorImpl.~effect/Effect/successCont node_modules/effect/src/internal/effect.ts:1587:28
+ ❯ FiberImpl.succeedWith node_modules/effect/src/internal/effect.ts:802:30
+ ❯ ContImpl.succeedPayload [as ~effect/Effect/successCont] node_modules/effect/src/internal/effect.ts:1671:16
+ ❯ ExitPrimitive.~effect/Effect/evaluate node_modules/effect/src/internal/core.ts:609:30
+ ❯ FiberImpl.runLoop node_modules/effect/src/internal/effect.ts:741:43
+ ❯ FiberImpl.evaluate node_modules/effect/src/internal/effect.ts:665:23
+ ❯ runFiber node_modules/effect/src/internal/effect.ts:5842:9
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/todo.story.test.ts > sets the intended value on the existing row and keeps confirmed projection on failure
+Error: Story.expectExact: expected Tasks.complete({"id":"one","completed":true}); pending: nothing
+ ❯ StepsImpl.expectExact node_modules/effect/src/ui/internal/steps.ts:418:13
+ ❯ tests/todo.story.test.ts:25:8
+     23|     s.send(Message.ObservedTasks({ tasks: [{ id: "one", title: "Draft"…
+     24|     s.send(Message.SetCompleted({ id: "one", completed: true }))
+     25|       .expectExact(CompleteTask.make({ id: "one", completed: true }));
+       |        ^
+     26|     s.resolve(CompleteTask, Message.WriteFailed({ reason: "Write rejec…
+     27|     expect(s.model.tasks[0]?.completed).toBe(false);
+ ❯ IteratorImpl.~effect/Effect/successCont node_modules/effect/src/internal/effect.ts:1587:28
+ ❯ FiberImpl.succeedWith node_modules/effect/src/internal/effect.ts:802:30
+ ❯ ContImpl.succeedPayload [as ~effect/Effect/successCont] node_modules/effect/src/internal/effect.ts:1671:16
+ ❯ ExitPrimitive.~effect/Effect/evaluate node_modules/effect/src/internal/core.ts:609:30
+ ❯ FiberImpl.runLoop node_modules/effect/src/internal/effect.ts:741:43
+ ❯ FiberImpl.evaluate node_modules/effect/src/internal/effect.ts:665:23
+ ❯ runFiber node_modules/effect/src/internal/effect.ts:5842:9
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  3 failed (3)
+   Start at  18:28:02
+   Duration  5.61s (import 78%, transform 16%, tests 4%, worker 2%)
+

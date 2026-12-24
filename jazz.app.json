@@ -1,0 +1,8 @@
+{
+  "$schema": "https://jazz.tools/schemas/jazz.app.v1.json",
+  "$generated": {
+    "by": "jazz-tools generate from schema.ts — edit the TypeScript, not this file",
+    "sha256": "fbe7ea947388cad65755ad1d3512edab678365e3021c46f2865d7b6ac11c1658"
+  },
+  "tables": { "tasks": { "columns": { "title": "string", "completed": "boolean" } } }
+}

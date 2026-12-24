@@ -1,0 +1,4 @@
+$ playwright test --list
+Listing tests:
+  tasks.spec.ts:3:1 › device-local task persists through reload and remains absent in another browser profile
+Total: 1 test in 1 file

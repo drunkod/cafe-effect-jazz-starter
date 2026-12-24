@@ -1,0 +1,47 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[
+  {
+    "id": "fsevents@2.3.3",
+    "name": "fsevents",
+    "version": "2.3.3",
+    "size": 22808,
+    "unpackedSize": 173224,
+    "shasum": "cac6407785d03675a2a5e1a5305c697b347d90d6",
+    "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+    "filename": "fsevents-2.3.3.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1133,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 3203,
+        "mode": 420
+      },
+      {
+        "path": "fsevents.d.ts",
+        "size": 1431,
+        "mode": 420
+      },
+      {
+        "path": "fsevents.js",
+        "size": 2483,
+        "mode": 420
+      },
+      {
+        "path": "fsevents.node",
+        "size": 163626,
+        "mode": 493
+      },
+      {
+        "path": "package.json",
+        "size": 1348,
+        "mode": 420
+      }
+    ],
+    "entryCount": 6,
+    "bundled": []
+  }
+]

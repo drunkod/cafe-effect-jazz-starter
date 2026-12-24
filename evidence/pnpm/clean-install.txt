@@ -1,0 +1,21 @@
+✓ Lockfile passes supply-chain policies (verified 2m ago)
+Lockfile is up to date, resolution step is skipped
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: <isolated-store>/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +97
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 97, reused 97, downloaded 0, added 97, done
+
+dependencies:
++ effect 4.2.1
++ jazz-tools 2.0.0-beta.10
+
+devDependencies:
++ @playwright/test 1.63.0
++ @types/node 24.10.0
++ typescript 5.9.3
++ vite 8.3.1
++ vitest 5.0.2
+
+Done in 2.5s using pnpm v12.11.2

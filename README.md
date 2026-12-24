@@ -4,14 +4,18 @@ A small, original starting point for test-first software development with AI age
 
 ## Quick start
 
-Use Node 24 (verified: 24.24.0) and npm 11 (verified: 11.21.3).
+Use Node 24 (verified: 24.24.0) and PNPM 12.11.2 (pinned in `packageManager`; [official installation guide](https://pnpm.io/installation)).
 
 ```bash
-npm ci
-npm run verify
-npm run dev
+node --version
+pnpm --version
+pnpm install --frozen-lockfile
+pnpm run verify
+pnpm run dev
 # Open the localhost URL printed by Vite.
 ```
+
+Use the pinned PNPM version. The `pnpm-workspace.yaml` permits only the reviewed esbuild 0.27.7 build script and explicitly declines the protobufjs 8.0.1 advisory script and optional fsevents 2.3.3 build (published prebuilt macOS binary); do not broaden script execution to fix installations.
 
 The example is a **device-local** task list. Add a task and mark that same row complete/reopen. The browser opens Jazz with the local-first client and `serverUrl: null`; no remote authority, login, collaboration, or cloud account is used. It stores data in the browser's Jazz local replica. Do not rely on this demo for account isolation on shared devices, encrypted backup, or production authorization. The independently tested owner policy is a starting point for a future synchronized backend, not something enforced by this standalone local session.
 
@@ -48,21 +52,21 @@ Start with [the agent contract](AGENTS.md). Use one behavior per vertical slice:
 
 The direct UI task write waits for local durability, not server acceptance. A local ACK doesn't prove another device observed a change. The read stream is the source of the displayed task projection. No automatic mutation retries, no blind remote toggles, no unauthorized server client.
 
-## Evidence at initial handoff
+## Acceptance evidence
 
 | Command | Result |
 |---|---|
-| `npm run test:fast` (RED before implementation) | 3 intended failures: two Story commands and one HtmlScene command |
-| `npm ci --offline` | PASS exit 0 in a clean checkout; lockfile unchanged |
-| `npm run verify` | PASS: schema drift check, strict TS, 10/10 tests, Vite production build |
-| `npm run test:browser -- --list` | 1 real browser test enumerated; no Chromium executed |
-| `npm run test:browser` | NOT RUN / BLOCKED in the initial runner; matching Chromium absent |
+| Historical npm RED before first implementation | 3 intended failures: two Story commands and one HtmlScene command |
+| `pnpm install --frozen-lockfile` | PASS, exit 0; independent clean frozen offline install also PASS, lockfile unchanged |
+| `pnpm run verify` | PASS twice: schema drift check, strict TS, 10/10 tests, Vite production build; two build manifests identical |
+| `pnpm run test:browser --list` | 1 real browser test enumerated; no Chromium executed |
+| `pnpm run test:browser` | NOT RUN / BLOCKED in the verified runner; matching Chromium absent |
 
 For the Playwright acceptance on your own supported machine, provision the pinned official browser and run:
 
 ```bash
-npx playwright install chromium
-npm run test:browser
+pnpm exec playwright install chromium
+pnpm run test:browser
 ```
 
 Or supply an already provisioned compatible browser executable via `CHROMIUM_PATH`. The test must launch real Chromium; its listing or a generated bundle is not browser proof. A failed provision is not a passing test. No browser binary is downloaded by the starter's standard verification.
@@ -71,9 +75,9 @@ This initial example does not validate multi-user synchronization, remote durabi
 
 ## Reference versions and attribution
 
-- Effect 4.2.1 / Jazz Tools 2.0.0-beta.10 / TypeScript 5.9.3 / Vite 8.3.1 / Vitest 5.0.2 / Playwright 1.63.0; exact transitive versions in `package-lock.json`.
+- Effect 4.2.1 / Jazz Tools 2.0.0-beta.10 / TypeScript 5.9.3 / Vite 8.3.1 / Vitest 5.0.2 / Playwright 1.63.0; exact transitive versions in `pnpm-lock.yaml`.
 - [Café pinned methodology](https://github.com/Effect-TS/cafe/blob/24b11ca81ff476386c5b428d425ad2ee50cb4c66/AGENTS.md), consulted as a behavioral process reference; no CAFE or Foldkit source code copied.
 - [Effect UI official 4.2.1 testing reference](https://github.com/Effect-TS/effect/tree/97bb35b0d030a3423dd7ddb3517adfe7a1e4592b/ai-docs/src/90_ui/10_testing).
 - [Jazz quickstart at matching upstream reference](https://github.com/garden-co/jazz/blob/37dff65ee9654897810e589f13dc28cf8d08d1e8/docs/public/quickstart.md).
 
-Dependency licenses are recorded in the lockfile. No licenses or author attributions of original source repositories have been replaced. Selection of a redistribution license for this new private starter belongs to its owner.
+The lockfile records exact dependency identities and integrity values; individual dependency package metadata and LICENSE files govern their licenses. No licenses or author attributions of original source repositories have been replaced. Selection of a redistribution license for this new private starter belongs to its owner.

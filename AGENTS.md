@@ -2,6 +2,8 @@
 
 Read [START-HERE.md](START-HERE.md) for onboarding, and the [behavior issue](.github/ISSUE_TEMPLATE/behavior.md) and [PR evidence](.github/PULL_REQUEST_TEMPLATE.md) templates for handoffs. Read `docs/METHODOLOGY.md`, `docs/architecture.md`, `docs/acceptance.md`, and `docs/JAZZ-LOCAL-FIRST.md` before changing behavior. The installed package types and lockfile, not examples from another release, are the API authority.
 
+Use the exact PNPM version in `packageManager`, install with `pnpm install --frozen-lockfile`, and run `pnpm run verify`. Keep the narrow version-scoped build-script permissions in `pnpm-workspace.yaml`; never approve all dependency scripts.
+
 ## One behavior, one evidence chain
 
 1. Identify a vertical slice and one observable acceptance criterion. Record the current base commit and a reference (specification, issue, or pinned source). Preserve existing behavior; list explicit exclusions.

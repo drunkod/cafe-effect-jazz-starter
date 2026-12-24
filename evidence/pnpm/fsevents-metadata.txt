@@ -1,0 +1,11 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+{
+  "scripts": {
+    "test": "/bin/bash ./test.sh 2>/dev/null",
+    "build": "node-gyp clean && rm -f fsevents.node && node-gyp rebuild && node-gyp clean",
+    "clean": "node-gyp clean && rm -f fsevents.node",
+    "install": "node-gyp rebuild",
+    "prepublishOnly": "npm run build"
+  },
+  "dist.integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="
+}

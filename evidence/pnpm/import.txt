@@ -1,0 +1,9 @@
+[WARN] Request took 19818ms: https://registry.npmjs.org/effect
+[WARN] Request took 19896ms: https://registry.npmjs.org/jazz-tools
+[WARN] Request took 20082ms: https://registry.npmjs.org/vitest
+[WARN] Request took 20103ms: https://registry.npmjs.org/vite
+[WARN] Request took 20476ms: https://registry.npmjs.org/@types%2Fnode
+[WARN] Request took 21633ms: https://registry.npmjs.org/@playwright%2Ftest
+[WARN] Request took 22235ms: https://registry.npmjs.org/typescript
+[WARN] 1 deprecated subdependencies found: @opentelemetry/sdk-trace-base@2.7.1
+Done in 32.6s using pnpm v12.11.2

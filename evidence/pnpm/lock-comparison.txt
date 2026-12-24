@@ -1,0 +1,7 @@
+npm unique application package/version pairs: 158
+pnpm unique application package/version pairs: 158
+application added: []
+application removed: []
+shared integrity changes: []
+pnpm distinct package-manager packages: 15
+all app package/version identities and integrity values match: True

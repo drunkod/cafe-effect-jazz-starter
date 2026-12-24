@@ -9,7 +9,7 @@ export default defineConfig({
     launchOptions: process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {},
   },
   webServer: {
-    command: "npm run build && npm run preview -- --port 4179 --strictPort",
+    command: "pnpm run build && pnpm run preview --port 4179 --strictPort",
     url: "http://127.0.0.1:4179",
     reuseExistingServer: false,
     timeout: 30_000,

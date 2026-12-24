@@ -1,0 +1,5 @@
+v24.24.0
+12.11.2
+Version 1.63.0
+Pinned Chromium present: false
+System Chromium backing executable present: false

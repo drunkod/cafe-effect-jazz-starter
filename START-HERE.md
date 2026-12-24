@@ -8,9 +8,9 @@ If this repository is marked as a GitHub template, use **Use this template** to 
 git clone <your-new-repository-url> fresh-project
 cd fresh-project
 node --version
-npm --version
-npm ci
-npm run verify
+pnpm --version
+pnpm install --frozen-lockfile
+pnpm run verify
 git status --short
 ```
 
@@ -18,9 +18,9 @@ This is the smoke recipe for the new checkout, not a claim that a freshly genera
 
 ## First 10 minutes (human or coding agent)
 
-1. Read [AGENTS.md](AGENTS.md). Read the current `package.json`, lockfile and `.node-version`; do not adopt a newer API by assumption.
-2. In your private checkout, run `node --version`, `npm --version`, then `npm ci` and `npm run verify`. Record the result; don't repin packages merely to make a local tool mismatch disappear. Verification runs schema drift, TypeScript, Vitest and the production build. It does **not** run a browser.
-3. Run `npm run dev`, open its loopback URL and inspect the tiny task example using synthetic data. This browser session is device-local, not an authenticated collaborative app.
+1. Read [AGENTS.md](AGENTS.md). Read the current `package.json`, `pnpm-lock.yaml`, `pnpm-workspace.yaml` and `.node-version`; do not adopt a newer API by assumption.
+2. In your private checkout, run `node --version`, `pnpm --version`, then `pnpm install --frozen-lockfile` and `pnpm run verify`. Record the result; don't repin packages merely to make a local tool mismatch disappear. Verification runs schema drift, TypeScript, Vitest and the production build. It does **not** run a browser.
+3. Run `pnpm run dev`, open its loopback URL and inspect the tiny task example using synthetic data. This browser session is device-local, not an authenticated collaborative app.
 4. Describe your first vertical slice in [docs/architecture.md](docs/architecture.md) and [docs/acceptance.md](docs/acceptance.md). Give one agent the first RED assertion, a second the minimal GREEN implementation, and an independent reviewer the assembled candidate.
 
 ## Where to look, in order
@@ -34,12 +34,12 @@ This is the smoke recipe for the new checkout, not a claim that a freshly genera
 | Actual Jazz evidence | `tests/todo.jazz.test.ts`, `tests/todo.policy.test.ts` |
 | Real UI acceptance entry | `e2e/tasks.spec.ts`, `playwright.config.ts` |
 
-Use `npm run test:fast` while iterating and `npm run test:integration` when changing the actual Jazz adapter/policy. `npm run test:browser` requires a compatible Playwright Chromium; browser listing is not execution. See the [README](README.md) for precise setup and results.
+Use `pnpm run test:fast` while iterating and `pnpm run test:integration` when changing the actual Jazz adapter/policy. `pnpm run test:browser` requires a compatible Playwright Chromium; browser listing is not execution. See the [README](README.md) for precise setup and results.
 
 ## Replace the starter example safely
 
 - Set an application-specific package name, HTML title and unique Jazz `scope` in `src/browser/main.ts` **before** storing real data. Scope changes later may select a separate replica; do not erase or merge old data as a shortcut.
-- Replace the task table and policy in `schema.ts`, then regenerate (`npm run generate`) and confirm `npm run check:schema`. Do not hand-edit generated files. For data that already exists, plan and test migrations before changing schema or scope.
+- Replace the task table and policy in `schema.ts`, then regenerate (`pnpm run generate`) and confirm `pnpm run check:schema`. Do not hand-edit generated files. For data that already exists, plan and test migrations before changing schema or scope.
 - Adapt the domain types, UI model/commands, role policy tests and browser scenario to the first real feature. Retain the sample until your replacement passes its relevant tests; then remove dead sample files/tests. Update `test:fast` and `test:integration` paths if renaming tests. Do not retain a misleading README acceptance claim.
 - Keep an explicit decision about when to add remote sync and verified identity; the local-only sample and server policy fixture do not prove a remote authenticated collaborative application.
 

@@ -1,0 +1,4 @@
+GET http://127.0.0.1:4179/ exit=0
+Expected built HTML title present: true
+$ vite preview --host 127.0.0.1 --port 4179 --strictPort
+  ➜  Local:   http://127.0.0.1:4179/

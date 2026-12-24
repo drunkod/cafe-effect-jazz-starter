@@ -12,7 +12,7 @@
     "test:fast": "vitest run tests/todo.story.test.ts tests/todo.scene.test.ts",
     "test:integration": "vitest run tests/todo.jazz.test.ts tests/todo.policy.test.ts",
     "test:browser": "playwright test",
-    "verify": "npm run check:schema && npm run typecheck && npm test && npm run build",
+    "verify": "pnpm run check:schema && pnpm run typecheck && pnpm test && pnpm run build",
     "check:schema": "jazz-tools generate --check"
   },
   "keywords": [],
@@ -32,5 +32,5 @@
   "engines": {
     "node": ">=24 <25"
   },
-  "packageManager": "npm@11.21.3"
+  "packageManager": "pnpm@12.11.2"
 }

@@ -1,0 +1,52 @@
+✓ Lockfile passes supply-chain policies (verified 43s ago)
+Lockfile is up to date, resolution step is skipped
+Downloading jazz-wasm@2.0.0-beta.10: 0.00 B/17.19 MB
+Downloading @rolldown/binding-linux-x64-gnu@1.2.19: 0.00 B/8.83 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 0.00 B/30.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 0.00 B/38.49 MB
+Downloading effect@4.2.1: 0.00 B/15.72 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: <isolated-store>/v11
+  Virtual store is at:             node_modules/.pnpm
+Update available! 12.11.2 → 12.30.1.
+Changelog: https://pnpm.io/v/12.30.1
+To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -
+Downloading jazz-tools@2.0.0-beta.10: 261.30 kB/38.49 MB
+Progress: resolved 97, reused 0, downloaded 80, added 64
+Progress: resolved 97, reused 0, downloaded 84, added 64
+Downloading effect@4.2.1: 2.11 MB/15.72 MB
+Downloading jazz-wasm@2.0.0-beta.10: 5.14 MB/17.19 MB
+Downloading jazz-wasm@2.0.0-beta.10: 6.07 MB/17.19 MB
+Downloading effect@4.2.1: 5.13 MB/15.72 MB
+Downloading effect@4.2.1: 5.97 MB/15.72 MB
+Downloading effect@4.2.1: 7.10 MB/15.72 MB
+Downloading jazz-tools@2.0.0-beta.10: 3.75 MB/38.49 MB
+Downloading effect@4.2.1: 9.57 MB/15.72 MB
+Downloading effect@4.2.1: 11.45 MB/15.72 MB
+Downloading effect@4.2.1: 12.83 MB/15.72 MB
+Downloading jazz-tools@2.0.0-beta.10: 8.10 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 9.85 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 13.73 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 19.12 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 24.05 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 25.53 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 33.16 MB/38.49 MB
+Progress: resolved 97, reused 0, downloaded 97, added 97
+Packages: +97
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 97, reused 0, downloaded 97, added 97, done
+.../esbuild@0.27.7/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.27.7/node_modules/esbuild postinstall: Done
+
+dependencies:
++ effect 4.2.1
++ jazz-tools 2.0.0-beta.10
+
+devDependencies:
++ @playwright/test 1.63.0
++ @types/node 24.10.0
++ typescript 5.9.3
++ vite 8.3.1
++ vitest 5.0.2
+
+Done in 30.9s using pnpm v12.11.2

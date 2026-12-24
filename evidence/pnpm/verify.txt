@@ -1,0 +1,101 @@
+✓ Lockfile passes supply-chain policies (verified 2m ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 97, reused 0, downloaded 1, added 0
+Downloading jazz-tools@2.0.0-beta.10: 0.00 B/38.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 0.00 B/30.49 MB
+Downloading effect@4.2.1: 0.00 B/15.72 MB
+Downloading jazz-wasm@2.0.0-beta.10: 0.00 B/17.19 MB
+Progress: resolved 97, reused 0, downloaded 59, added 32
+Downloading @rolldown/binding-linux-x64-gnu@1.2.19: 0.00 B/8.83 MB
+[WARN] Tarball download average speed 45 KiB/s (size 76 KiB) is below 50 KiB/s: https://registry.npmjs.org/@opentelemetry/sdk-trace-base/-/sdk-trace-base-2.7.1.tgz (GET)
+[WARN] Tarball download average speed 5 KiB/s (size 7 KiB) is below 50 KiB/s: https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz (GET)
+[WARN] Tarball download average speed 2 KiB/s (size 3 KiB) is below 50 KiB/s: https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz (GET)
+[WARN] Tarball download average speed 1 KiB/s (size 4 KiB) is below 50 KiB/s: https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz (GET)
+[WARN] Tarball download average speed 1 KiB/s (size 2 KiB) is below 50 KiB/s: https://registry.npmjs.org/@protobufjs/pool/-/pool-1.1.0.tgz (GET)
+[WARN] Tarball download average speed 0 KiB/s (size 1 KiB) is below 50 KiB/s: https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz (GET)
+[WARN] Tarball download average speed 4 KiB/s (size 11 KiB) is below 50 KiB/s: https://registry.npmjs.org/bare-addon-resolve/-/bare-addon-resolve-1.12.0.tgz (GET)
+[WARN] Tarball download average speed 22 KiB/s (size 58 KiB) is below 50 KiB/s: https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz (GET)
+Downloading jazz-tools@2.0.0-beta.10: 3.67 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 5.41 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 6.28 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 7.74 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 8.59 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 10.03 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 11.43 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 14.24 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 17.77 MB/38.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 13.77 MB/30.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 15.06 MB/30.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 16.08 MB/30.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 21.14 MB/38.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 18.42 MB/30.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 24.63 MB/38.49 MB
+Downloading jazz-tools@2.0.0-beta.10: 27.51 MB/38.49 MB
+Downloading @garden-co/jazz-napi-linux-x64-gnu@2.0.0-beta.10: 28.33 MB/30.49 MB
+Progress: resolved 97, reused 0, downloaded 96, added 91
+Packages: +97
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 97, reused 0, downloaded 97, added 97, done
+.../esbuild@0.27.7/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.27.7/node_modules/esbuild postinstall: Done
+
+dependencies:
++ effect 4.2.1
++ jazz-tools 2.0.0-beta.10
+
+devDependencies:
++ @playwright/test 1.63.0
++ @types/node 24.10.0
++ typescript 5.9.3
++ vite 8.3.1
++ vitest 5.0.2
+
+Done in 43.1s using pnpm v12.11.2
+$ pnpm run check:schema && pnpm run typecheck && pnpm test && pnpm run build
+$ jazz-tools generate --check
+jazz.app.json, jazz.permissions.json and jazz.generated.ts are up to date with the app's TS.
+Deploy your backend to publish them: createJazz publishes the schema, its permissions and its migrations when it starts.
+$ tsc --noEmit
+$ vitest run
+
+ RUN  v5.0.2 <checkout>
+
+
+ Test Files  4 passed (4)
+      Tests  10 passed (10)
+   Start at  18:52:56
+   Duration  13.15s (import 76%, transform 12%, tests 12%)
+
+$ vite build
+vite v8.3.1 building client environment for production...
+transforming...
+✓ 986 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                  0.54 kB │ gzip:     0.34 kB
+dist/assets/jazz-broker-worker-BnSTyZ6N.js                     507.66 kB
+dist/assets/jazz_wasm_plain_bg-46UYXZZp.wasm                12,463.55 kB │ gzip: 4,021.82 kB
+dist/assets/jazz_wasm_bg-CbM9d31t.wasm                      18,126.29 kB │ gzip: 5,924.73 kB
+dist/assets/index-CuDD9lut.css                                   0.67 kB │ gzip:     0.40 kB
+dist/assets/node-foreground-node-lease.browser-2mfp13Qb.js       0.14 kB │ gzip:     0.12 kB
+dist/assets/stable_attributes-Da1cVmkh.js                        0.24 kB │ gzip:     0.15 kB
+dist/assets/wipe-keys-CJvr9brT.js                                0.27 kB │ gzip:     0.21 kB
+dist/assets/ExportResult-B_sczRdM.js                             0.70 kB │ gzip:     0.42 kB
+dist/assets/esm-BAH9bsRI.js                                      1.64 kB │ gzip:     0.85 kB
+dist/assets/esm-C4IWaIiu.js                                      2.52 kB │ gzip:     1.05 kB
+dist/assets/diag-api-3Z_Eel3W.js                                 3.22 kB │ gzip:     1.41 kB
+dist/assets/browser-store-Dh3NfMNM.js                            3.80 kB │ gzip:     1.53 kB
+dist/assets/esm-B6fv9hsD.js                                      4.28 kB │ gzip:     1.84 kB
+dist/assets/trace-api-B3epRU0r.js                                4.95 kB │ gzip:     1.66 kB
+dist/assets/create-legacy-browser-delegate-BUg44Grl.js           8.13 kB │ gzip:     3.18 kB
+dist/assets/private-store-errors-CaOAkKQ_.js                    16.50 kB │ gzip:     6.48 kB
+dist/assets/esm-CBM5DYRH.js                                     19.22 kB │ gzip:     5.95 kB
+dist/assets/index-shim-BvOb2Izx.js                              29.90 kB │ gzip:     9.32 kB
+dist/assets/jazz_wasm_plain-CA6Ndofp.js                         41.72 kB │ gzip:     9.77 kB
+dist/assets/jazz_wasm-BSqBbEU0.js                               45.00 kB │ gzip:    10.25 kB
+dist/assets/delete-local-first-store-DCs-Ig1k.js                47.41 kB │ gzip:    13.75 kB
+dist/assets/local-first-5YH9ntI2.js                             79.05 kB │ gzip:    21.97 kB
+dist/assets/index-CcrkZQFK.js                                  338.75 kB │ gzip:   114.83 kB
+dist/assets/db-B-qYp2Vb.js                                     479.98 kB │ gzip:   143.98 kB
+
+✓ built in 11.88s

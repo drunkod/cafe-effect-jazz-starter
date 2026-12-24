@@ -19,6 +19,8 @@ Before writing real application data, set your own unique app scope in `src/brow
 
 ## Development method
 
+[Start here](START-HERE.md) to create and customize a fresh project. Use the [behavior issue template](.github/ISSUE_TEMPLATE/behavior.md) and [PR evidence template](.github/PULL_REQUEST_TEMPLATE.md) for each slice.
+
 Start with [the agent contract](AGENTS.md). Use one behavior per vertical slice: a meaningful failing test, the smallest implementation, independent review, then real evidence. The method is documented in [Café/Effect methodology](docs/METHODOLOGY.md), [architecture](docs/architecture.md), [acceptance template](docs/acceptance.md), [Jazz local-first guide](docs/JAZZ-LOCAL-FIRST.md), and [role prompts for your AI team](docs/agent-prompts.md).
 
 ### First task for a new project

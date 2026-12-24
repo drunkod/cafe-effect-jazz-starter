@@ -1,6 +1,6 @@
 # Agent contract: Café × Effect v4 × Jazz
 
-Read `docs/METHODOLOGY.md`, `docs/architecture.md`, `docs/acceptance.md`, and `docs/JAZZ-LOCAL-FIRST.md` before changing behavior. The installed package types and lockfile, not examples from another release, are the API authority.
+Read [START-HERE.md](START-HERE.md) for onboarding, and the [behavior issue](.github/ISSUE_TEMPLATE/behavior.md) and [PR evidence](.github/PULL_REQUEST_TEMPLATE.md) templates for handoffs. Read `docs/METHODOLOGY.md`, `docs/architecture.md`, `docs/acceptance.md`, and `docs/JAZZ-LOCAL-FIRST.md` before changing behavior. The installed package types and lockfile, not examples from another release, are the API authority.
 
 ## One behavior, one evidence chain
 
